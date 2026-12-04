@@ -1,0 +1,10 @@
+scope,level,total_episodes,true_positives,false_alarms,false_alarms_per_year
+Full 3 Years (2023-2025),Level 1 - Watch (target >= 1.95 m),51,48,3,1.0
+Full 3 Years (2023-2025),Level 2 - Warning (target >= 2.306 m),43,41,2,0.67
+Full 3 Years (2023-2025),Level 3 - Close (target >= 3.237 m),18,14,4,1.33
+Calibration (2023),Level 1 - Watch (target >= 1.95 m),20,18,2,2.0
+Calibration (2023),Level 2 - Warning (target >= 2.306 m),17,17,0,0.0
+Calibration (2023),Level 3 - Close (target >= 3.237 m),8,7,1,1.0
+Test Split (2024-2025),Level 1 - Watch (target >= 1.95 m),32,30,2,1.0
+Test Split (2024-2025),Level 2 - Warning (target >= 2.306 m),26,24,2,1.0
+Test Split (2024-2025),Level 3 - Close (target >= 3.237 m),10,7,3,1.5

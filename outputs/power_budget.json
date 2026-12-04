@@ -1,0 +1,102 @@
+{
+  "battery": {
+    "model": "Pro-Range 12.8V 12Ah (4S2P) LiFePO4 with BMS",
+    "nominal_wh": 153.60000000000002,
+    "usable_wh_80pct_dod": 122.88
+  },
+  "solar_panel": {
+    "model": "12V 20W Polycrystalline Solar Panel",
+    "monsoon_psh_hours": 2.0,
+    "derating_factor": 0.75,
+    "monsoon_daily_wh": 30.0,
+    "clear_daily_wh": 67.5
+  },
+  "daily_consumption": {
+    "baseline_loads": [
+      {
+        "component": "ESP32-WROOM-32 (active 20s/15m + sleep)",
+        "power_w": 0.056,
+        "hours_per_day": 24.0,
+        "wh_day": 1.34
+      },
+      {
+        "component": "6m Waterproof Ultrasonic Probe (switched 5s/15m)",
+        "power_w": 0.18,
+        "hours_per_day": 0.133,
+        "wh_day": 0.02
+      },
+      {
+        "component": "HS-S09-LB Rain Sensor (switched 5s/15m)",
+        "power_w": 0.09,
+        "hours_per_day": 0.133,
+        "wh_day": 0.01
+      },
+      {
+        "component": "7Semi EC200U 4G Cat-1 Modem (+25% weak-signal margin)",
+        "power_w": 0.066,
+        "hours_per_day": 24.0,
+        "wh_day": 1.59
+      },
+      {
+        "component": "10A Solar Charge Controller (quiescent)",
+        "power_w": 0.12,
+        "hours_per_day": 24.0,
+        "wh_day": 2.88
+      }
+    ],
+    "baseline_wh_day": 5.84,
+    "flood_alert_loads": [
+      {
+        "component": "P10 Outdoor Red LED Signboard (35% duty, 6h L2/L3)",
+        "power_w": 4.0,
+        "hours_per_day": 6.0,
+        "wh_day": 24.0
+      },
+      {
+        "component": "2x Promax 12V Red Strobe + Hooter (4h L3)",
+        "power_w": 1.68,
+        "hours_per_day": 4.0,
+        "wh_day": 6.72
+      },
+      {
+        "component": "2x 12V Linear Actuators (close + open cycles)",
+        "power_w": 72.0,
+        "hours_per_day": 0.0167,
+        "wh_day": 1.2
+      },
+      {
+        "component": "Relay Coil Hold (4-ch opto-isolated, 6h)",
+        "power_w": 0.4,
+        "hours_per_day": 6.0,
+        "wh_day": 2.4
+      }
+    ],
+    "worst_flood_day_wh": 40.16
+  },
+  "five_cloudy_days_autonomy": {
+    "scenario_a_4standby_1flood_wh": 63.52,
+    "scenario_a_margin_wh": 59.36,
+    "scenario_b_5day_heavy_alert_wh": 115.0,
+    "scenario_b_margin_wh": 7.88,
+    "autonomy_days_at_baseline": 21.0
+  },
+  "annual_running_cost_inr": 2820,
+  "annual_opex_breakdown": [
+    {
+      "item": "M2M IoT SIM 1-year data plan renewal (Airtel/Jio)",
+      "cost_inr": 600
+    },
+    {
+      "item": "Quarterly preventive cleaning (ultrasonic probe, solar panel, barrier grease)",
+      "cost_inr": 1200
+    },
+    {
+      "item": "Consumables / seals / cable tie / desiccant replacement",
+      "cost_inr": 400
+    },
+    {
+      "item": "Amortized LiFePO4 battery replacement reserve (5-yr life)",
+      "cost_inr": 620
+    }
+  ]
+}

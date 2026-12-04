@@ -1,0 +1,18 @@
+{
+  "river": "River Tyne (Northumberland, UK)",
+  "distance_km": 33.2,
+  "start_date": "2023-01-01",
+  "end_date": "2025-12-31",
+  "upstream": {
+    "name": "Haltwhistle",
+    "measure_id": "70595640-1c65-4cfc-be3d-89c730c782ae-level-i-900-m-qualified",
+    "lat": 54.9678,
+    "lon": -2.4601
+  },
+  "downstream": {
+    "name": "Bywell (Bridge Site)",
+    "measure_id": "e786e60f-a0f1-4955-aa57-f22ba39c7427-level-i-900-m-qualified",
+    "lat": 54.9498,
+    "lon": -1.9404
+  }
+}
